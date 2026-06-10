@@ -1,0 +1,68 @@
+/* ===== 卡片容器 ===== */
+.card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  overflow: hidden; /* 让图片的圆角跟随卡片 */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  width: 360px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* ===== 卡片图片 ===== */
+.card-image {
+  width: 100%;
+  height: 280px;
+  object-fit: cover; /* 保持比例填满，不变形 */
+  display: block;
+}
+
+/* ===== 卡片正文区域 ===== */
+.card-body {
+  padding: 24px 20px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+}
+
+/* ===== 标题 ===== */
+.card-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 0;
+  color: #111111;
+}
+
+/* ===== 类别 ===== */
+.card-genre {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #222222;
+  margin: 0 0 12px;
+}
+
+/* ===== View Menu 按钮 ===== */
+.card-button {
+  display: inline-block;
+  background-color: #c81e22; /* 跟设计图里的红色一致 */
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 10px 28px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.card-button:hover {
+  background-color: #a8181b;
+}
+
+.card-button:active {
+  transform: scale(0.97);
+}
